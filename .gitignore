@@ -1,0 +1,79 @@
+# ============================================================
+# Secrets, Credentials, Keys, and Certificates (NEVER COMMIT)
+# ============================================================
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.csr
+*.der
+*.gpg
+*.asc
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+
+*secret*
+*secrets*
+*credential*
+*credentials*
+*apikey*
+*api_key*
+*token*
+*oauth*
+*password*
+*passwd*
+*auth*.json
+service-account*.json
+gcloud-credentials*.json
+.netrc
+.npmrc
+.pypirc
+.aws/
+.ssh/
+.gcp/
+.kube/
+kubeconfig
+
+# ============================================================
+# Personal Information (PII) & Local/Private Working Files
+# ============================================================
+*pii*
+*personal*
+private/
+**/private/
+local/
+**/local/
+*.local
+*.local.*
+
+# ============================================================
+# Scratch, Logs, Databases, OS & Editor Artifacts
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+temp/
+.cache/
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.sublime-*
