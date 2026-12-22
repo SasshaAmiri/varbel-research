@@ -22,6 +22,8 @@
 | [補足監査](https://github.com/SasshaAmiri/varbel-research/blob/e861dca419eb99b6620cd6eb66b2401736a50d0a/reports/RED-01.md) | 7つの論点からの反証 |
 | [独立計算監査](https://github.com/SasshaAmiri/varbel-research/blob/e861dca419eb99b6620cd6eb66b2401736a50d0a/reports/CHECK-01.md) | 原典の照合と需要範囲の再計算 |
 
+<img width="930" height="409" alt="スクリーンショット 2026-12-23 1 08 21" src="https://github.com/user-attachments/assets/1605a950-8938-4e4f-8f6f-952f0e61d75a" />
+
 ## 調査 02　食品生産工程の最適配置
 
 [サマリーPDFを開く](https://github.com/SasshaAmiri/varbel-research/blob/astra/architecture-02/output/pdf/VARBEL-Summary-02.pdf)
