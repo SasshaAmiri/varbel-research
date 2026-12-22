@@ -3,7 +3,7 @@
 VARBEL の事業判断・プロダクト戦略・ポジショニング設計を支える市場調査の**唯一の原本（Single Source of Truth）**です。
 
 > [!IMPORTANT]
-> 本リポジトリは初期構築段階です。ASTRA の承認・指示があるまで実調査データの収集・追記は開始しません。
+> 初期構築（PROMPT 00）は完了済みです。Orca で作業を始める際は [AGENTS.md](./AGENTS.md) と [Master Protocol](./MASTER_PROTOCOL.md) を確認してください。ASTRA の承認・指示があるまで実調査データの収集・追記は開始しません。
 
 ---
 
@@ -71,6 +71,7 @@ VARBEL の事業判断・プロダクト戦略・ポジショニング設計を�
 varbel-research/
 ├── README.md                              # 本ファイル（目的・調査方針・構成・手順）
 ├── AGENTS.md                              # マルチエージェント運用ルール・レビュー基準
+├── MASTER_PROTOCOL.md                     # 調査の分業・6段階の手順・証拠管理・完了条件
 ├── .gitignore                             # 秘密情報・認証情報・個人情報・一時ファイル除外設定
 ├── cases/                                 # 競合事例ドキュメント（1事例1ファイル）
 │   └── .gitkeep
