@@ -4,7 +4,7 @@
 ## 方式別工程と供給経路
 
 ```mermaid
-flowchart LR
+flowchart TD
   S[原料・基礎加工 S] --> FA[A 集中調理・全品組立・充填]
   FA -->|完成品冷蔵| KA[A 店はサンド全体再熱・飲料そのまま]
   S --> FB[B 業者で成形・切断・計量]
